@@ -17,8 +17,8 @@ def index(request):
             mail_admins(subject, message)
 
             f.save()
-            messages.add_message(request, messages.INFO, 'votre message a été envoyer avec success.')
-            return redirect('contact')
+            messages.add_message(request, messages.INFO, 'Votre message a été envoyé avec succès.')
+            return redirect('index')
     else:
         f = ContactusForm()
     context = {
